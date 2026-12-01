@@ -57,7 +57,7 @@ function App() {
 }
 export default App;
 ```
-##cal.js
+## cal.js
 ```
 import React, { useState } from 'react';
 import './Calculator.css';
