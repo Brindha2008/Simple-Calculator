@@ -127,7 +127,8 @@ button {
 
 
 ## OUTPUT
-<img width="1912" height="1016" alt="image" src="https://github.com/user-attachments/assets/dbdf64c2-45f3-4823-8f39-05f8532d1a35" />
+<img width="645" height="617" alt="image" src="https://github.com/user-attachments/assets/a28326ee-0437-43a7-8956-bc41436a3158" />
+
 
 
 ## RESULT
