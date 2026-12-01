@@ -1,7 +1,7 @@
 # Ex04 Simple Calculator - React Project
-## Date:14-03-2026
-## Name : 
-## Reg No :
+## Date:01/12/2026
+## Name : BRINDHA A R
+## Reg No :212225040050
 
 ## AIM
 To  develop a Simple Calculator using React.js with clean and responsive design, ensuring a smooth user experience across different screen sizes.
