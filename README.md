@@ -48,10 +48,86 @@ Deploy the website.
 Upload to GitHub Pages for free hosting.
 
 ## PROGRAM
+## app.js
+```
+import Calculator from './Calculator';
 
+function App() {
+  return <Calculator />;
+}
+export default App;
+```
+##cal.js
+```
+import React, { useState } from 'react';
+import './Calculator.css';
+
+function Calculator() {
+  const [text, setText] = useState('');
+
+  return (
+    <div className="box">
+      <input value={text} readOnly placeholder="0" />
+      <div className="buttons">
+        <button onClick={() => setText(text + '7')}>7</button>
+        <button onClick={() => setText(text + '8')}>8</button>
+        <button onClick={() => setText(text + '9')}>9</button>
+        <button onClick={() => setText(text + '/')}>/</button>
+
+        <button onClick={() => setText(text + '4')}>4</button>
+        <button onClick={() => setText(text + '5')}>5</button>
+        <button onClick={() => setText(text + '6')}>6</button>
+        <button onClick={() => setText(text + '*')}>*</button>
+
+        <button onClick={() => setText(text + '1')}>1</button>
+        <button onClick={() => setText(text + '2')}>2</button>
+        <button onClick={() => setText(text + '3')}>3</button>
+        <button onClick={() => setText(text + '-')}>-</button>
+
+        <button onClick={() => setText('')}>C</button>
+        <button onClick={() => setText(text + '0')}>0</button>
+        <button onClick={() => setText(eval(text).toString())}>=</button>
+        <button onClick={() => setText(text + '+')}>+</button>
+      </div>
+    </div>
+  );
+}
+export default Calculator;
+```
+## cal.css
+```
+.box {
+  width: 220px;
+  margin: 50px auto;
+  padding: 15px;
+  background: black;
+  border-radius: 10px;
+}
+input {
+  width: 90%;
+  height: 40px;
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: right;
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+button {
+  height: 45px;
+  font-size: 18px;
+  background: orange;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+```
 
 
 ## OUTPUT
+<img width="1912" height="1016" alt="image" src="https://github.com/user-attachments/assets/dbdf64c2-45f3-4823-8f39-05f8532d1a35" />
 
 
 ## RESULT
